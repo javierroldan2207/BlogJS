@@ -40,8 +40,5 @@ async function cargarPost() {
         console.log("Error al cargar datos", error)
 
     }
-
-
-
 }
 cargarPost();
