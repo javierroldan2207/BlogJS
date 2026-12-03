@@ -1,33 +1,72 @@
 {
   "users": [
-    { "id": 1, "name": "Ana López", "email": "ana@example.com" },
-    { "id": 2, "name": "Carlos Pérez", "email": "carlos@example.com" },
-    { "id": 3, "name": "Lucía Gómez", "email": "lucia@example.com" }
+    {
+      "id": "1",
+      "name": "Ana López",
+      "email": "ana@example.com"
+    },
+    {
+      "id": "2",
+      "name": "Carlos Pérez",
+      "email": "carlos@example.com"
+    },
+    {
+      "id": "3",
+      "name": "Lucía Gómez",
+      "email": "lucia@example.com"
+    }
   ],
   "articles": [
     {
-      "id": 1,
+      "id": "1",
       "title": "Introducción a JavaScript",
       "content": "JavaScript es el lenguaje de la web...",
       "autorId": 1
     },
     {
-      "id": 2,
+      "id": "2",
       "title": "Primeros pasos con React",
       "content": "React permite crear interfaces con componentes...",
       "autorId": 2
     },
     {
-      "id": 3,
+      "id": "3",
       "title": "¿Qué es una API REST?",
       "content": "Una API REST permite comunicar aplicaciones...",
       "autorId": 1
     }
   ],
   "comments": [
-    { "id": 1, "comment": "Muy buen artículo", "userId": 2, "articleId": 1 },
-    { "id": 2, "comment": "Me ha servido mucho", "userId": 3, "articleId": 1 },
-    { "id": 3, "comment": "Gracias por la explicación", "userId": 1, "articleId": 2 },
-    { "id": 4, "comment": "Esperaba más ejemplos", "userId": 3, "articleId": 3 }
-  ]
+    {
+      "id": "1",
+      "comment": "Muy buen artículo",
+      "userId": 2,
+      "articleId": 1
+    },
+    {
+      "id": "2",
+      "comment": "Me ha servido mucho",
+      "userId": 3,
+      "articleId": 1
+    },
+    {
+      "id": "3",
+      "comment": "Gracias por la explicación",
+      "userId": 1,
+      "articleId": 2
+    },
+    {
+      "id": "4",
+      "comment": "Esperaba más ejemplos",
+      "userId": 3,
+      "articleId": 3
+    },
+    {
+      "id": "_FngnUI_cB4",
+      "comment": "Hola",
+      "userId": null,
+      "articleId": 1
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
